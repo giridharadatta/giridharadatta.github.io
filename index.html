@@ -35,7 +35,7 @@
         radial-gradient(circle at 92% 88%, rgba(113,31,32,.09), transparent 29rem),
         var(--bg);
       font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.7;
+      line-height: 1.72;
     }
 
     .shell {
@@ -66,12 +66,15 @@
       font-size: .98rem;
     }
 
-    .nav a:last-child {
-      color: var(--muted);
+    .nav-links {
+      display: flex;
+      gap: 18px;
       font-family: Arial, Helvetica, sans-serif;
       font-size: .8rem;
-      text-decoration: none;
     }
+
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--maroon); }
 
     .hero { padding: 32px 0 28px; }
 
@@ -146,7 +149,7 @@
     }
 
     .apology {
-      max-width: 760px;
+      max-width: 790px;
       padding: 24px 26px;
       border-left: 3px solid var(--gold);
       border-radius: 0 15px 15px 0;
@@ -167,7 +170,6 @@
     }
 
     .section { padding: 48px 0 0; }
-
     .section-head { margin-bottom: 20px; }
 
     .section h2 {
@@ -180,7 +182,7 @@
     }
 
     .section-note {
-      max-width: 680px;
+      max-width: 720px;
       margin: 10px 0 0;
       color: var(--muted);
       font-family: Arial, Helvetica, sans-serif;
@@ -303,42 +305,43 @@
       box-shadow: 0 10px 25px rgba(113,31,32,.18);
     }
 
-    .offering {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 18px;
-    }
-
-    .card {
-      padding: 30px;
+    .letter-card {
+      padding: clamp(26px, 5vw, 46px);
       border: 1px solid var(--line);
-      border-radius: 20px;
-      background: rgba(255,251,242,.76);
+      border-radius: 24px;
+      background: rgba(255,251,242,.82);
+      box-shadow: 0 15px 44px rgba(67,19,21,.06);
     }
 
-    .card h3 {
-      margin: 0 0 12px;
-      color: var(--deep);
-      font-size: 1.26rem;
-      font-weight: 500;
-    }
-
-    .card p {
-      margin: 0;
+    .letter-card p {
+      max-width: 820px;
+      margin: 0 0 18px;
       color: var(--muted);
-      font-size: .97rem;
+      font-size: 1rem;
     }
 
-    .dark {
+    .letter-card p:last-of-type { margin-bottom: 0; }
+
+    .letter-card strong {
+      color: var(--deep);
+      font-weight: 600;
+    }
+
+    .devotion {
+      margin: 26px 0;
+      padding: 24px 26px;
+      border-radius: 18px;
+      color: rgba(255,248,239,.9);
       background: linear-gradient(145deg, #711f20, #431315);
+      font-size: 1.04rem;
+      font-style: italic;
     }
 
-    .dark h3 { color: #fff8ef; }
-    .dark p { color: rgba(255,248,239,.83); }
-
-    .signature {
-      margin-top: 16px;
-      color: var(--gold-soft);
+    .closing {
+      margin-top: 26px;
+      padding-top: 23px;
+      border-top: 1px solid var(--line);
+      color: var(--deep);
       font-style: italic;
     }
 
@@ -351,8 +354,7 @@
     }
 
     @media (max-width: 820px) {
-      .performance,
-      .offering { grid-template-columns: 1fr; }
+      .performance { grid-template-columns: 1fr; }
       .video-stage { min-height: 320px; }
     }
 
@@ -360,13 +362,15 @@
       .shell { width: min(100% - 22px, 1040px); }
       .topbar { position: static; }
       .nav { min-height: 58px; }
+      .nav-links a:first-child { display: none; }
       .hero { padding-top: 16px; }
       .hero-card { border-radius: 22px; }
       .apology { padding: 20px; }
       .section { padding-top: 38px; }
       .video-stage { min-height: 280px; padding: 26px 20px; }
-      .meta, .card { padding: 24px 21px; }
+      .meta, .letter-card { padding: 24px 21px; }
       .button { width: 100%; }
+      .devotion { padding: 20px; }
     }
   </style>
 </head>
@@ -374,7 +378,10 @@
   <header class="topbar">
     <div class="shell nav">
       <a class="brand" href="#top">Giridhara Datta</a>
-      <a href="#recording">Current recording ↓</a>
+      <div class="nav-links">
+        <a href="#about">A little about me</a>
+        <a href="#recording">Current recording ↓</a>
+      </div>
     </div>
   </header>
 
@@ -429,28 +436,43 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="about">
       <div class="shell">
         <div class="section-head">
-          <div class="kicker">Why this means so much to me</div>
-          <h2>A chance I did not want to let pass</h2>
+          <div class="kicker">A little about me — and why this means so much</div>
+          <h2>Ranjani ma'am, Gayatri ma'am…</h2>
         </div>
 
-        <div class="offering">
-          <div class="card">
-            <h3>My intention</h3>
-            <p>
-              I am not approaching this merely as another class or another item to add to a profile. I deeply admire the musicianship, discipline, bhava, and integrity that I hear in your music. The possibility of learning under you means far more to me than I can express properly on a webpage.
-            </p>
+        <div class="letter-card">
+          <p>
+            I am <strong>Giridhara Datta, from Bengaluru</strong>, and I am currently pursuing my M.Tech at IIT Bombay. I honestly do not know how to express this without sounding overly emotional, but I have looked up to both of you for years with a reverence that goes far beyond simply admiring two great musicians. In my own musical world, I have always placed you both on a pedestal that is almost divine. Your music has been something I have listened to with wonder, tried to learn from, and returned to again and again.
+          </p>
+
+          <p>
+            From <strong>2022 through 2026</strong>, whenever you performed in Bengaluru, I made it a point not to miss your concerts. Those evenings were never just another concert for me. I would wait for them, sit there trying to absorb every detail I could, and leave feeling that there was so much more in Carnatic music that I wanted to understand.
+          </p>
+
+          <p>
+            Carnatic music has been a part of my life for many years, although engineering and academics gradually took up more and more of my time. During my undergraduate years, I was part of my college's Indian music team, performed at several events, and continued singing and practising Carnatic compositions whenever I could. Somewhere within me, though, I have always felt that I should return to music properly — not casually, not only whenever time permits, but with discipline, consistency, and the humility to learn again from the fundamentals.
+          </p>
+
+          <div class="devotion">
+            If I am fortunate enough to learn from both of you, I cannot imagine receiving anything you teach me casually. When someone you have revered for years personally shows you how something should be sung, corrected, or understood, every such instruction carries an immense sense of responsibility. To me, it would feel almost sacred.
           </div>
 
-          <div class="card dark">
-            <h3>With humility</h3>
-            <p>
-              I know that a hastily arranged page and an informal clip are not the way I would ideally present myself before artists I hold in such reverence. I only chose to do this because I did not want a lack of an existing upload to make me miss the opportunity altogether. I hope you will kindly excuse the temporary nature of the recording.
-            </p>
-            <div class="signature">— Giridhara Datta</div>
-          </div>
+          <p>
+            I am still studying at IIT Bombay, and I know my academics will continue to demand a lot from me. But if I am given this opportunity, I want to say this with complete sincerity: <strong>I will make the time, I will dedicate myself, and I will work properly on whatever you teach me.</strong> I would want to practise every correction with immense respect, return to it again and again, and do justice to the trust behind your teaching.
+          </p>
+
+          <p>
+            That is why I became so anxious about missing this opportunity. I did not already have a polished recording uploaded anywhere, and when I saw that the number of places was limited, I simply could not bring myself to wait and risk losing the chance altogether. So I put this little page together first and submitted the link while I prepared a proper recording. I hope you will forgive the hurried nature of it.
+          </p>
+
+          <p>
+            If I am given even a small opportunity to learn from you, I would value it more than I can properly put into words. I do not want merely to learn a few more compositions. I want to learn how to listen better, practise better, understand the music more deeply, and become a more sincere student of Carnatic music. To receive that guidance from the two musicians I have revered for years would mean an enormous amount to me.
+          </p>
+
+          <div class="closing">With immense respect and pranams,<br />Giridhara Datta</div>
         </div>
       </div>
     </section>
