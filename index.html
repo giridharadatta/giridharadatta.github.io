@@ -6,22 +6,22 @@
   <meta name="description" content="A humble Carnatic vocal offering by Giridhara Datta for Ranjani and Gayatri." />
   <meta name="theme-color" content="#4d1718" />
   <meta property="og:title" content="With Pranams to Ranjani & Gayatri | Giridhara Datta" />
-  <meta property="og:description" content="A humble Carnatic vocal offering and application recording by Giridhara Datta." />
+  <meta property="og:description" content="A small personal page and collection of Carnatic vocal recordings." />
   <meta property="og:type" content="website" />
   <title>With Pranams to Ranjani & Gayatri | Giridhara Datta</title>
 
   <style>
     :root {
       --bg: #fbf5e9;
-      --paper: rgba(255, 251, 242, 0.94);
+      --paper: rgba(255, 251, 242, 0.95);
       --ink: #2e2420;
-      --muted: #776760;
+      --muted: #76665f;
       --maroon: #711f20;
       --deep: #431315;
       --gold: #b98532;
       --gold-soft: #ead8b7;
-      --line: rgba(113,31,32,.14);
-      --shadow: 0 28px 80px rgba(67,19,21,.13);
+      --line: rgba(113, 31, 32, 0.14);
+      --shadow: 0 28px 80px rgba(67, 19, 21, 0.12);
     }
 
     * { box-sizing: border-box; }
@@ -31,29 +31,29 @@
       margin: 0;
       color: var(--ink);
       background:
-        radial-gradient(circle at 8% 5%, rgba(185,133,50,.13), transparent 26rem),
-        radial-gradient(circle at 92% 88%, rgba(113,31,32,.09), transparent 29rem),
+        radial-gradient(circle at 8% 5%, rgba(185, 133, 50, 0.13), transparent 26rem),
+        radial-gradient(circle at 92% 88%, rgba(113, 31, 32, 0.09), transparent 29rem),
         var(--bg);
       font-family: Georgia, "Times New Roman", serif;
       line-height: 1.72;
     }
 
     .shell {
-      width: min(1040px, calc(100% - 30px));
+      width: min(1060px, calc(100% - 30px));
       margin: 0 auto;
     }
 
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 10;
-      border-bottom: 1px solid rgba(113,31,32,.08);
-      background: rgba(251,245,233,.86);
+      z-index: 20;
+      border-bottom: 1px solid rgba(113, 31, 32, 0.08);
+      background: rgba(251, 245, 233, 0.88);
       backdrop-filter: blur(14px);
     }
 
     .nav {
-      min-height: 68px;
+      min-height: 66px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -63,25 +63,29 @@
     .brand {
       color: var(--deep);
       text-decoration: none;
-      font-size: .98rem;
+      font-size: 0.98rem;
     }
 
     .nav-links {
       display: flex;
       gap: 18px;
       font-family: Arial, Helvetica, sans-serif;
-      font-size: .8rem;
+      font-size: 0.8rem;
     }
 
-    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
     .nav-links a:hover { color: var(--maroon); }
 
-    .hero { padding: 32px 0 28px; }
+    .hero { padding: 28px 0 24px; }
 
     .hero-card {
       position: relative;
       overflow: hidden;
-      padding: clamp(42px, 8vw, 78px) clamp(24px, 7vw, 74px);
+      padding: clamp(42px, 8vw, 80px) clamp(24px, 7vw, 76px);
       border: 1px solid var(--line);
       border-radius: 30px;
       background: var(--paper);
@@ -93,7 +97,7 @@
       position: absolute;
       right: 24px;
       top: -30px;
-      color: rgba(113,31,32,.035);
+      color: rgba(113, 31, 32, 0.035);
       font-size: 160px;
       line-height: 1;
       pointer-events: none;
@@ -103,23 +107,24 @@
     .kicker {
       color: var(--gold);
       font-family: Arial, Helvetica, sans-serif;
-      font-size: .74rem;
+      font-size: 0.74rem;
       font-weight: 700;
-      letter-spacing: .18em;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
     }
 
     h1 {
-      max-width: 780px;
+      max-width: 800px;
       margin: 14px 0 0;
       color: var(--deep);
-      font-size: clamp(2.7rem, 7vw, 5.5rem);
+      font-size: clamp(2.8rem, 7vw, 5.7rem);
       font-weight: 500;
-      letter-spacing: -.04em;
-      line-height: .98;
+      letter-spacing: -0.04em;
+      line-height: 0.98;
     }
 
     .dedication {
+      max-width: 760px;
       margin: 20px 0 0;
       color: var(--maroon);
       font-size: clamp(1.08rem, 3vw, 1.42rem);
@@ -130,10 +135,10 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      width: min(300px, 75%);
+      width: min(310px, 75%);
       margin: 30px 0;
       color: var(--gold);
-      font-size: .7rem;
+      font-size: 0.7rem;
     }
 
     .ornament::before,
@@ -141,35 +146,35 @@
       content: "";
       height: 1px;
       flex: 1;
-      background: linear-gradient(to right, rgba(185,133,50,.65), transparent);
+      background: linear-gradient(to right, rgba(185, 133, 50, 0.65), transparent);
     }
 
     .ornament::after {
-      background: linear-gradient(to left, rgba(185,133,50,.65), transparent);
+      background: linear-gradient(to left, rgba(185, 133, 50, 0.65), transparent);
     }
 
-    .apology {
-      max-width: 790px;
+    .note {
+      max-width: 820px;
       padding: 24px 26px;
       border-left: 3px solid var(--gold);
       border-radius: 0 15px 15px 0;
-      background: rgba(185,133,50,.07);
+      background: rgba(185, 133, 50, 0.07);
     }
 
-    .apology strong {
+    .note strong {
       display: block;
       margin-bottom: 8px;
       color: var(--deep);
       font-size: 1.05rem;
     }
 
-    .apology p {
+    .note p {
       margin: 0;
       color: var(--muted);
       font-size: 1rem;
     }
 
-    .section { padding: 48px 0 0; }
+    .section { padding: 50px 0 0; }
     .section-head { margin-bottom: 20px; }
 
     .section h2 {
@@ -178,144 +183,28 @@
       font-size: clamp(1.8rem, 4vw, 2.55rem);
       font-weight: 500;
       line-height: 1.12;
-      letter-spacing: -.025em;
+      letter-spacing: -0.025em;
     }
 
-    .section-note {
-      max-width: 720px;
+    .section-intro {
+      max-width: 760px;
       margin: 10px 0 0;
       color: var(--muted);
       font-family: Arial, Helvetica, sans-serif;
-      font-size: .9rem;
-    }
-
-    .performance {
-      display: grid;
-      grid-template-columns: 1.25fr .75fr;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: 24px;
-      background: rgba(255,251,242,.88);
-      box-shadow: 0 18px 50px rgba(67,19,21,.08);
-    }
-
-    .video-stage {
-      position: relative;
-      min-height: 390px;
-      display: grid;
-      place-items: center;
-      padding: 34px;
-      text-align: center;
-      color: #fff9f0;
-      background:
-        radial-gradient(circle at center, rgba(185,133,50,.2), transparent 24%),
-        linear-gradient(135deg, #5a1a1c, #2b1214 68%, #1c0c0d);
-    }
-
-    .video-stage::before {
-      content: "";
-      position: absolute;
-      inset: 22px;
-      border: 1px solid rgba(234,216,183,.16);
-      border-radius: 18px;
-      pointer-events: none;
-    }
-
-    .play {
-      width: 82px;
-      height: 82px;
-      margin: 0 auto 18px;
-      display: grid;
-      place-items: center;
-      border: 1px solid rgba(255,255,255,.35);
-      border-radius: 50%;
-      background: rgba(255,255,255,.08);
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 1.45rem;
-    }
-
-    .video-stage h3 {
-      margin: 0;
-      font-size: clamp(1.5rem, 3vw, 2rem);
-      font-weight: 500;
-    }
-
-    .video-stage p {
-      max-width: 430px;
-      margin: 8px auto 0;
-      color: rgba(255,249,240,.72);
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: .84rem;
-    }
-
-    .video-link {
-      position: absolute;
-      inset: 0;
-      z-index: 4;
-    }
-
-    .meta {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 34px;
-    }
-
-    .badge {
-      width: max-content;
-      margin-bottom: 16px;
-      padding: 7px 10px;
-      border: 1px solid rgba(185,133,50,.32);
-      border-radius: 999px;
-      color: #8c6220;
-      background: rgba(185,133,50,.08);
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: .7rem;
-      font-weight: 700;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-    }
-
-    .meta h3 {
-      margin: 0 0 12px;
-      color: var(--deep);
-      font-size: 1.45rem;
-      font-weight: 500;
-    }
-
-    .meta p {
-      margin: 0 0 24px;
-      color: var(--muted);
-      font-size: .94rem;
-    }
-
-    .button {
-      min-height: 46px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0 18px;
-      border-radius: 999px;
-      color: #fff8ef;
-      background: var(--maroon);
-      text-decoration: none;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: .83rem;
-      font-weight: 700;
-      box-shadow: 0 10px 25px rgba(113,31,32,.18);
+      font-size: 0.9rem;
     }
 
     .letter-card {
-      padding: clamp(26px, 5vw, 46px);
+      padding: clamp(28px, 5vw, 48px);
       border: 1px solid var(--line);
       border-radius: 24px;
-      background: rgba(255,251,242,.82);
-      box-shadow: 0 15px 44px rgba(67,19,21,.06);
+      background: rgba(255, 251, 242, 0.84);
+      box-shadow: 0 15px 44px rgba(67, 19, 21, 0.06);
     }
 
     .letter-card p {
-      max-width: 820px;
-      margin: 0 0 18px;
+      max-width: 850px;
+      margin: 0 0 19px;
       color: var(--muted);
       font-size: 1rem;
     }
@@ -328,48 +217,131 @@
     }
 
     .devotion {
-      margin: 26px 0;
+      margin: 27px 0;
       padding: 24px 26px;
       border-radius: 18px;
-      color: rgba(255,248,239,.9);
+      color: rgba(255, 248, 239, 0.9);
       background: linear-gradient(145deg, #711f20, #431315);
       font-size: 1.04rem;
       font-style: italic;
     }
 
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .recording-card {
+      position: relative;
+      overflow: hidden;
+      min-height: 230px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(255, 251, 242, 0.84);
+      box-shadow: 0 14px 40px rgba(67, 19, 21, 0.06);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .recording-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 46px rgba(67, 19, 21, 0.1);
+    }
+
+    .recording-card::after {
+      content: "♪";
+      position: absolute;
+      right: 20px;
+      bottom: -12px;
+      color: rgba(113, 31, 32, 0.05);
+      font-size: 7rem;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .recording-index {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(185, 133, 50, 0.34);
+      border-radius: 50%;
+      color: var(--gold);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .recording-card h3 {
+      margin: 28px 0 7px;
+      color: var(--deep);
+      font-size: 1.35rem;
+      font-weight: 500;
+    }
+
+    .recording-card p {
+      max-width: 390px;
+      margin: 0;
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.86rem;
+    }
+
+    .open-link {
+      width: max-content;
+      margin-top: 24px;
+      color: var(--maroon);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .open-link:hover { text-decoration: underline; }
+
+    .gallery-note {
+      margin-top: 18px;
+      padding: 20px 22px;
+      border-radius: 16px;
+      color: var(--muted);
+      background: rgba(113, 31, 32, 0.04);
+      font-size: 0.94rem;
+    }
+
     .closing {
-      margin-top: 26px;
-      padding-top: 23px;
+      margin-top: 28px;
+      padding-top: 22px;
       border-top: 1px solid var(--line);
       color: var(--deep);
       font-style: italic;
     }
 
     footer {
-      padding: 50px 0 42px;
+      padding: 52px 0 42px;
       text-align: center;
       color: #9a877e;
       font-family: Arial, Helvetica, sans-serif;
-      font-size: .76rem;
+      font-size: 0.76rem;
     }
 
-    @media (max-width: 820px) {
-      .performance { grid-template-columns: 1fr; }
-      .video-stage { min-height: 320px; }
+    @media (max-width: 780px) {
+      .gallery { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 560px) {
-      .shell { width: min(100% - 22px, 1040px); }
+      .shell { width: min(100% - 22px, 1060px); }
       .topbar { position: static; }
       .nav { min-height: 58px; }
       .nav-links a:first-child { display: none; }
       .hero { padding-top: 16px; }
       .hero-card { border-radius: 22px; }
-      .apology { padding: 20px; }
-      .section { padding-top: 38px; }
-      .video-stage { min-height: 280px; padding: 26px 20px; }
-      .meta, .letter-card { padding: 24px 21px; }
-      .button { width: 100%; }
+      .note { padding: 20px; }
+      .section { padding-top: 40px; }
+      .letter-card, .recording-card { padding: 23px 21px; }
       .devotion { padding: 20px; }
     }
   </style>
@@ -380,7 +352,7 @@
       <a class="brand" href="#top">Giridhara Datta</a>
       <div class="nav-links">
         <a href="#about">A little about me</a>
-        <a href="#recording">Current recording ↓</a>
+        <a href="#recordings">Recordings ↓</a>
       </div>
     </div>
   </header>
@@ -394,85 +366,112 @@
           <p class="dedication">A very small offering, from someone who has admired and revered your music for years.</p>
           <div class="ornament" aria-hidden="true">◆</div>
 
-          <div class="apology">
-            <strong>My sincere apologies if you are seeing this page before I have replaced the recording below.</strong>
+          <div class="note">
+            <strong>A small note before you listen</strong>
             <p>
-              I did not have any of my singing uploaded publicly anywhere when I came across this opportunity. I am presently trying to record and upload a proper piece specifically for this application. Since the number of slots is limited, and I was genuinely afraid of missing the chance to learn under you, I submitted this website link immediately and placed an informal video of mine here temporarily, simply so that there is something available to hear in the meantime.
+              I am travelling at the moment, and when I came across this opportunity I realised that I did not have any of my singing uploaded online at all. I genuinely did not want to lose the chance to apply simply because I did not already have a public recording link. So I quickly put together this little website with the help of AI and uploaded whatever recordings I could find on my phone. They are informal recordings from different moments, not a carefully prepared submission, but I wanted to share them rather than let the opportunity pass.
             </p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="recording">
-      <div class="shell">
-        <div class="section-head">
-          <div class="kicker">Temporary recording</div>
-          <h2>An informal clip of me singing</h2>
-          <p class="section-note">
-            This is not the recording I intend as my final submission. I am recording a proper performance now and will replace only this video link as soon as it is ready; this website URL will remain the same.
-          </p>
-        </div>
-
-        <article class="performance">
-          <div class="video-stage">
-            <div>
-              <div class="play" aria-hidden="true">▶</div>
-              <h3>Play the current recording</h3>
-              <p>Opens the informal video currently being used as a placeholder.</p>
-            </div>
-            <a class="video-link js-performance-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Open current singing video"></a>
-          </div>
-
-          <div class="meta">
-            <div class="badge">Placeholder only</div>
-            <h3>Current informal recording</h3>
-            <p>
-              I am sharing this only because I had no public upload ready at the time of applying. A fresh, dedicated recording is being prepared for this page.
-            </p>
-            <a class="button js-performance-link" href="#" target="_blank" rel="noopener noreferrer">Watch current video ↗</a>
-          </div>
-        </article>
       </div>
     </section>
 
     <section class="section" id="about">
       <div class="shell">
         <div class="section-head">
-          <div class="kicker">A little about me — and why this means so much</div>
-          <h2>Ranjani ma'am, Gayatri ma'am…</h2>
+          <div class="kicker">A little about me</div>
+          <h2>Why this opportunity means so much to me</h2>
         </div>
 
         <div class="letter-card">
           <p>
-            I am <strong>Giridhara Datta, from Bengaluru</strong>, and I am currently pursuing my M.Tech at IIT Bombay. I honestly do not know how to express this without sounding overly emotional, but I have looked up to both of you for years with a reverence that goes far beyond simply admiring two great musicians. In my own musical world, I have always placed you both on a pedestal that is almost divine. Your music has been something I have listened to with wonder, tried to learn from, and returned to again and again.
+            Ranjani ma’am, Gayatri ma’am — I am <strong>Giridhara Datta</strong>, from Bengaluru, and I am currently pursuing my M.Tech at IIT Bombay.
           </p>
 
           <p>
-            From <strong>2022 through 2026</strong>, whenever you performed in Bengaluru, I made it a point not to miss your concerts. Those evenings were never just another concert for me. I would wait for them, sit there trying to absorb every detail I could, and leave feeling that there was so much more in Carnatic music that I wanted to understand.
+            Carnatic music has been a part of my life for many years. During my undergraduate years, I was part of my college’s Indian music team, performed at several events, and continued singing and practising Carnatic compositions alongside my studies. Even when academics became demanding, music never stopped being something deeply personal to me.
           </p>
 
           <p>
-            Carnatic music has been a part of my life for many years, although engineering and academics gradually took up more and more of my time. During my undergraduate years, I was part of my college's Indian music team, performed at several events, and continued singing and practising Carnatic compositions whenever I could. Somewhere within me, though, I have always felt that I should return to music properly — not casually, not only whenever time permits, but with discipline, consistency, and the humility to learn again from the fundamentals.
+            From 2022 until I moved away from Bengaluru in 2026, whenever I knew that both of you were performing in Bengaluru, I made it a point to attend. Those concerts have stayed with me very deeply. I have admired your music for years — not only the beauty of the performances, but the discipline, bhava, clarity, and the depth with which you approach Carnatic music. Over time, that admiration became something much more personal for me. In my own musical world, I have always held both of you with a reverence that is very difficult for me to put into words.
           </p>
 
           <div class="devotion">
-            If I am fortunate enough to learn from both of you, I cannot imagine receiving anything you teach me casually. When someone you have revered for years personally shows you how something should be sung, corrected, or understood, every such instruction carries an immense sense of responsibility. To me, it would feel almost sacred.
+            That is why the possibility of learning from you means so much to me. If I am fortunate enough to be given that opportunity, whatever you teach me — however small the correction, however fundamental the exercise — would mean an immense amount to me. I would receive it with gratitude and respect, practise it seriously, and try my very best to do justice to what is being taught.
           </div>
 
           <p>
-            I am still studying at IIT Bombay, and I know my academics will continue to demand a lot from me. But if I am given this opportunity, I want to say this with complete sincerity: <strong>I will make the time, I will dedicate myself, and I will work properly on whatever you teach me.</strong> I would want to practise every correction with immense respect, return to it again and again, and do justice to the trust behind your teaching.
+            I am still a student at IIT Bombay, and my academics are demanding, but that only makes me more conscious of the responsibility involved. If I am given the privilege of learning from you, I will make the time for it and give it the consistency it deserves. To me, being taught by musicians I have looked up to with this much reverence would never feel like just another class. It would be something I would treasure, and something I would want to approach with sincerity every single time.
           </p>
 
           <p>
-            That is why I became so anxious about missing this opportunity. I did not already have a polished recording uploaded anywhere, and when I saw that the number of places was limited, I simply could not bring myself to wait and risk losing the chance altogether. So I put this little page together first and submitted the link while I prepared a proper recording. I hope you will forgive the hurried nature of it.
-          </p>
-
-          <p>
-            If I am given even a small opportunity to learn from you, I would value it more than I can properly put into words. I do not want merely to learn a few more compositions. I want to learn how to listen better, practise better, understand the music more deeply, and become a more sincere student of Carnatic music. To receive that guidance from the two musicians I have revered for years would mean an enormous amount to me.
+            More than simply learning a few compositions, I want to become a better student of Carnatic music — to listen better, understand better, practise better, and grow with the right guidance. To be able to learn that from both of you would genuinely mean more to me than I know how to express properly.
           </p>
 
           <div class="closing">With immense respect and pranams,<br />Giridhara Datta</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="recordings">
+      <div class="shell">
+        <div class="section-head">
+          <div class="kicker">Recordings from my phone</div>
+          <h2>A few informal recordings</h2>
+          <p class="section-intro">
+            These are simply the recordings I was able to find quickly on my phone while travelling. I have kept them here in the same order in which I selected them.
+          </p>
+        </div>
+
+        <div class="gallery">
+          <article class="recording-card">
+            <div>
+              <div class="recording-index">01</div>
+              <h3>Recording 1</h3>
+              <p>An informal vocal recording from my phone.</p>
+            </div>
+            <a class="open-link" href="https://drive.google.com/file/d/1lW-iQabaFj_a5L2GT1zUS65EIk3uM4PK/view?usp=sharing" target="_blank" rel="noopener noreferrer">Listen / watch ↗</a>
+          </article>
+
+          <article class="recording-card">
+            <div>
+              <div class="recording-index">02</div>
+              <h3>Recording 2</h3>
+              <p>An informal vocal recording from my phone.</p>
+            </div>
+            <a class="open-link" href="https://drive.google.com/file/d/1mDTOwu0GplEA9pChm42k8Y-CZ42mIe12/view?usp=sharing" target="_blank" rel="noopener noreferrer">Listen / watch ↗</a>
+          </article>
+
+          <article class="recording-card">
+            <div>
+              <div class="recording-index">03</div>
+              <h3>Recording 3</h3>
+              <p>An informal vocal recording from my phone.</p>
+            </div>
+            <a class="open-link" href="https://drive.google.com/file/d/1GugmNEHKWMvPCItfSuo64d4DtPWhKQgD/view?usp=sharing" target="_blank" rel="noopener noreferrer">Listen / watch ↗</a>
+          </article>
+
+          <article class="recording-card">
+            <div>
+              <div class="recording-index">04</div>
+              <h3>Recording 4</h3>
+              <p>An informal vocal recording from my phone.</p>
+            </div>
+            <a class="open-link" href="https://drive.google.com/file/d/1xNR4tRndBC_EgOxLypkhqHG20ftXBeZs/view?usp=sharing" target="_blank" rel="noopener noreferrer">Listen / watch ↗</a>
+          </article>
+
+          <article class="recording-card">
+            <div>
+              <div class="recording-index">05</div>
+              <h3>Recording 5</h3>
+              <p>An informal vocal recording from my phone.</p>
+            </div>
+            <a class="open-link" href="https://drive.google.com/file/d/1lpLm7xdSRgNFRbF5J1ytXrchKWhLAEI0/view?usp=sharing" target="_blank" rel="noopener noreferrer">Listen / watch ↗</a>
+          </article>
+        </div>
+
+        <div class="gallery-note">
+          Please excuse the informal nature and varying quality of these clips — this page was assembled quickly only because I did not want the absence of an existing online portfolio to stop me from applying.
         </div>
       </div>
     </section>
@@ -481,14 +480,5 @@
   <footer class="shell">
     Giridhara Datta · Carnatic Vocal · With pranams to Ranjani & Gayatri
   </footer>
-
-  <script>
-    // Replace only this URL when the final recording is ready.
-    const CURRENT_PERFORMANCE_URL = "https://drive.google.com/file/d/1tdaS4gJQKTqnqjV_x9bXiqHUSNyGgfy_/view?usp=drivesdk";
-
-    document.querySelectorAll('.js-performance-link').forEach(link => {
-      link.href = CURRENT_PERFORMANCE_URL;
-    });
-  </script>
 </body>
 </html>
