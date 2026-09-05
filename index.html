@@ -1,29 +1,286 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Content Creation - Coming Soon</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Carnatic vocal performance portfolio of Giridhara Datta." />
+  <meta name="theme-color" content="#6f1d1b" />
+  <title>Giridhara Datta | Carnatic Vocal</title>
   <style>
-    body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
-    footer { margin-top: 50px; font-size: 14px; }
-    a { text-decoration: none; color: #007bff; }
+    :root {
+      --bg: #fbf6ed;
+      --paper: rgba(255, 252, 246, 0.88);
+      --ink: #2e211d;
+      --muted: #74645d;
+      --maroon: #6f1d1b;
+      --maroon-dark: #4c1212;
+      --gold: #ba8431;
+      --line: rgba(111, 29, 27, 0.15);
+      --shadow: 0 24px 70px rgba(76, 18, 18, 0.11);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(186, 132, 49, 0.12), transparent 27rem),
+        radial-gradient(circle at 90% 90%, rgba(111, 29, 27, 0.08), transparent 28rem),
+        var(--bg);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      width: 24rem;
+      height: 24rem;
+      border: 1px solid rgba(186, 132, 49, 0.12);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    body::before { top: -13rem; right: -11rem; }
+    body::after { bottom: -15rem; left: -10rem; }
+
+    .page {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 54px 0 40px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: 68px 42px 56px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--paper);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(8px);
+    }
+
+    .hero::before {
+      content: "ॐ";
+      position: absolute;
+      top: -28px;
+      right: 20px;
+      font-size: 150px;
+      color: rgba(111, 29, 27, 0.035);
+      line-height: 1;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--gold);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--maroon-dark);
+      font-size: clamp(2.5rem, 7vw, 4.8rem);
+      font-weight: 500;
+      letter-spacing: -0.035em;
+      line-height: 0.98;
+    }
+
+    .role {
+      margin: 20px 0 0;
+      color: var(--maroon);
+      font-size: clamp(1.05rem, 3vw, 1.35rem);
+      font-style: italic;
+    }
+
+    .ornament {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: min(260px, 75%);
+      margin: 30px auto;
+      color: var(--gold);
+    }
+
+    .ornament::before,
+    .ornament::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: linear-gradient(to right, transparent, rgba(186, 132, 49, 0.65));
+    }
+
+    .ornament::after {
+      background: linear-gradient(to left, transparent, rgba(186, 132, 49, 0.65));
+    }
+
+    .intro {
+      max-width: 650px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.07rem;
+    }
+
+    .section {
+      padding: 54px 10px 0;
+    }
+
+    .section-head {
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      margin: 0 0 7px;
+      color: var(--maroon-dark);
+      font-size: clamp(1.65rem, 4vw, 2.15rem);
+      font-weight: 500;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.93rem;
+    }
+
+    .performances {
+      display: grid;
+      gap: 16px;
+    }
+
+    .performance-card {
+      display: grid;
+      grid-template-columns: 54px 1fr auto;
+      align-items: center;
+      gap: 18px;
+      padding: 21px 22px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 252, 246, 0.72);
+    }
+
+    .music-icon {
+      display: grid;
+      place-items: center;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      color: var(--maroon);
+      background: rgba(111, 29, 27, 0.075);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.35rem;
+    }
+
+    .performance-card h3 {
+      margin: 0 0 3px;
+      color: var(--ink);
+      font-size: 1.08rem;
+      font-weight: 600;
+    }
+
+    .performance-card p {
+      margin: 0;
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.88rem;
+    }
+
+    .status {
+      white-space: nowrap;
+      padding: 7px 11px;
+      border: 1px solid rgba(186, 132, 49, 0.32);
+      border-radius: 999px;
+      color: #8b621f;
+      background: rgba(186, 132, 49, 0.08);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .note {
+      margin-top: 18px;
+      padding: 18px 20px;
+      border-left: 3px solid var(--gold);
+      border-radius: 0 12px 12px 0;
+      color: var(--muted);
+      background: rgba(186, 132, 49, 0.06);
+      font-size: 0.96rem;
+    }
+
+    footer {
+      padding: 54px 10px 8px;
+      text-align: center;
+      color: #927f76;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.78rem;
+    }
+
+    footer span { color: var(--gold); }
+
+    @media (max-width: 620px) {
+      .page { padding-top: 18px; }
+      .hero { padding: 52px 22px 42px; border-radius: 22px; }
+      .section { padding-top: 42px; }
+      .performance-card {
+        grid-template-columns: 46px 1fr;
+        gap: 14px;
+        padding: 17px;
+      }
+      .music-icon { width: 46px; height: 46px; }
+      .status { grid-column: 2; justify-self: start; }
+    }
   </style>
 </head>
 <body>
-  <h1>🚀 AI Content Creation Platform</h1>
-  <p>Our website is under development.<br>
-     Stay tuned for exciting AI-powered content creation tools.</p>
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">Carnatic Vocal</p>
+      <h1>Giridhara Datta</h1>
+      <p class="role">Music Performance Portfolio</p>
+      <div class="ornament" aria-hidden="true">◆</div>
+      <p class="intro">
+        A small collection of my Carnatic vocal performances, shared with reverence for the tradition and with a sincere desire to keep learning, refining, and growing as a musician.
+      </p>
+    </section>
 
-  <h3>Contact Us</h3>
-  <p>Email: giridharadatta@gmail.com <br> Phone: +91 9632946716</p>
+    <section class="section" id="performances">
+      <div class="section-head">
+        <h2>Performances</h2>
+        <p>Recordings will appear here as they are added.</p>
+      </div>
 
-  <footer>
-    <p>
-      <a href="https://merchant.razorpay.com/policy/RQzScjdqQEa3La/shipping" target="_blank">Shipping Policy</a> | 
-      <a href="https://merchant.razorpay.com/policy/RQzScjdqQEa3La/terms" target="_blank">Terms & Conditions</a> | 
-      <a href="https://merchant.razorpay.com/policy/RQzScjdqQEa3La/refund" target="_blank">Cancellation & Refunds</a>
-    </p>
-  </footer>
+      <div class="performances">
+        <article class="performance-card">
+          <div class="music-icon" aria-hidden="true">♪</div>
+          <div>
+            <h3>Featured Carnatic Vocal Recording</h3>
+            <p>A fresh performance is currently being prepared for this portfolio.</p>
+          </div>
+          <span class="status">Uploading shortly</span>
+        </article>
+      </div>
+
+      <div class="note">
+        This page is being updated with my latest recordings. Please revisit this same link for the newest performance.
+      </div>
+    </section>
+
+    <footer>
+      Giridhara Datta <span>•</span> Carnatic Vocal
+    </footer>
+  </main>
 </body>
 </html>
