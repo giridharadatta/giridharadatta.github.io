@@ -3,104 +3,123 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Carnatic vocal performance portfolio of Giridhara Datta." />
-  <meta name="theme-color" content="#6f1d1b" />
-  <title>Giridhara Datta | Carnatic Vocal</title>
+  <meta name="description" content="A humble Carnatic vocal offering by Giridhara Datta for Ranjani and Gayatri." />
+  <meta name="theme-color" content="#4d1718" />
+  <meta property="og:title" content="With Pranams to Ranjani & Gayatri | Giridhara Datta" />
+  <meta property="og:description" content="A humble Carnatic vocal offering and application recording by Giridhara Datta." />
+  <meta property="og:type" content="website" />
+  <title>With Pranams to Ranjani & Gayatri | Giridhara Datta</title>
+
   <style>
     :root {
-      --bg: #fbf6ed;
-      --paper: rgba(255, 252, 246, 0.88);
-      --ink: #2e211d;
-      --muted: #74645d;
-      --maroon: #6f1d1b;
-      --maroon-dark: #4c1212;
-      --gold: #ba8431;
-      --line: rgba(111, 29, 27, 0.15);
-      --shadow: 0 24px 70px rgba(76, 18, 18, 0.11);
+      --bg: #fbf5e9;
+      --paper: rgba(255, 251, 242, 0.94);
+      --ink: #2e2420;
+      --muted: #776760;
+      --maroon: #711f20;
+      --deep: #431315;
+      --gold: #b98532;
+      --gold-soft: #ead8b7;
+      --line: rgba(113,31,32,.14);
+      --shadow: 0 28px 80px rgba(67,19,21,.13);
     }
 
     * { box-sizing: border-box; }
-
     html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
-      min-height: 100vh;
       color: var(--ink);
       background:
-        radial-gradient(circle at 12% 8%, rgba(186, 132, 49, 0.12), transparent 27rem),
-        radial-gradient(circle at 90% 90%, rgba(111, 29, 27, 0.08), transparent 28rem),
+        radial-gradient(circle at 8% 5%, rgba(185,133,50,.13), transparent 26rem),
+        radial-gradient(circle at 92% 88%, rgba(113,31,32,.09), transparent 29rem),
         var(--bg);
       font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.65;
+      line-height: 1.7;
     }
 
-    body::before,
-    body::after {
-      content: "";
-      position: fixed;
-      width: 24rem;
-      height: 24rem;
-      border: 1px solid rgba(186, 132, 49, 0.12);
-      border-radius: 50%;
-      pointer-events: none;
-      z-index: -1;
-    }
-
-    body::before { top: -13rem; right: -11rem; }
-    body::after { bottom: -15rem; left: -10rem; }
-
-    .page {
-      width: min(920px, calc(100% - 32px));
+    .shell {
+      width: min(1040px, calc(100% - 30px));
       margin: 0 auto;
-      padding: 54px 0 40px;
     }
 
-    .hero {
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid rgba(113,31,32,.08);
+      background: rgba(251,245,233,.86);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      color: var(--deep);
+      text-decoration: none;
+      font-size: .98rem;
+    }
+
+    .nav a:last-child {
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .8rem;
+      text-decoration: none;
+    }
+
+    .hero { padding: 32px 0 28px; }
+
+    .hero-card {
       position: relative;
       overflow: hidden;
-      text-align: center;
-      padding: 68px 42px 56px;
+      padding: clamp(42px, 8vw, 78px) clamp(24px, 7vw, 74px);
       border: 1px solid var(--line);
-      border-radius: 28px;
+      border-radius: 30px;
       background: var(--paper);
       box-shadow: var(--shadow);
-      backdrop-filter: blur(8px);
     }
 
-    .hero::before {
+    .hero-card::after {
       content: "ॐ";
       position: absolute;
-      top: -28px;
-      right: 20px;
-      font-size: 150px;
-      color: rgba(111, 29, 27, 0.035);
+      right: 24px;
+      top: -30px;
+      color: rgba(113,31,32,.035);
+      font-size: 160px;
       line-height: 1;
+      pointer-events: none;
     }
 
-    .eyebrow {
-      margin: 0 0 14px;
+    .eyebrow,
+    .kicker {
       color: var(--gold);
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.78rem;
+      font-size: .74rem;
       font-weight: 700;
-      letter-spacing: 0.2em;
+      letter-spacing: .18em;
       text-transform: uppercase;
     }
 
     h1 {
-      margin: 0;
-      color: var(--maroon-dark);
-      font-size: clamp(2.5rem, 7vw, 4.8rem);
+      max-width: 780px;
+      margin: 14px 0 0;
+      color: var(--deep);
+      font-size: clamp(2.7rem, 7vw, 5.5rem);
       font-weight: 500;
-      letter-spacing: -0.035em;
-      line-height: 0.98;
+      letter-spacing: -.04em;
+      line-height: .98;
     }
 
-    .role {
+    .dedication {
       margin: 20px 0 0;
       color: var(--maroon);
-      font-size: clamp(1.05rem, 3vw, 1.35rem);
+      font-size: clamp(1.08rem, 3vw, 1.42rem);
       font-style: italic;
     }
 
@@ -108,9 +127,10 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      width: min(260px, 75%);
-      margin: 30px auto;
+      width: min(300px, 75%);
+      margin: 30px 0;
       color: var(--gold);
+      font-size: .7rem;
     }
 
     .ornament::before,
@@ -118,169 +138,335 @@
       content: "";
       height: 1px;
       flex: 1;
-      background: linear-gradient(to right, transparent, rgba(186, 132, 49, 0.65));
+      background: linear-gradient(to right, rgba(185,133,50,.65), transparent);
     }
 
     .ornament::after {
-      background: linear-gradient(to left, transparent, rgba(186, 132, 49, 0.65));
+      background: linear-gradient(to left, rgba(185,133,50,.65), transparent);
     }
 
-    .intro {
-      max-width: 650px;
-      margin: 0 auto;
+    .apology {
+      max-width: 760px;
+      padding: 24px 26px;
+      border-left: 3px solid var(--gold);
+      border-radius: 0 15px 15px 0;
+      background: rgba(185,133,50,.07);
+    }
+
+    .apology strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--deep);
+      font-size: 1.05rem;
+    }
+
+    .apology p {
+      margin: 0;
       color: var(--muted);
-      font-size: 1.07rem;
+      font-size: 1rem;
     }
 
-    .section {
-      padding: 54px 10px 0;
+    .section { padding: 48px 0 0; }
+
+    .section-head { margin-bottom: 20px; }
+
+    .section h2 {
+      margin: 6px 0 0;
+      color: var(--deep);
+      font-size: clamp(1.8rem, 4vw, 2.55rem);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -.025em;
     }
 
-    .section-head {
-      margin-bottom: 22px;
+    .section-note {
+      max-width: 680px;
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .9rem;
     }
 
-    h2 {
-      margin: 0 0 7px;
-      color: var(--maroon-dark);
-      font-size: clamp(1.65rem, 4vw, 2.15rem);
+    .performance {
+      display: grid;
+      grid-template-columns: 1.25fr .75fr;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255,251,242,.88);
+      box-shadow: 0 18px 50px rgba(67,19,21,.08);
+    }
+
+    .video-stage {
+      position: relative;
+      min-height: 390px;
+      display: grid;
+      place-items: center;
+      padding: 34px;
+      text-align: center;
+      color: #fff9f0;
+      background:
+        radial-gradient(circle at center, rgba(185,133,50,.2), transparent 24%),
+        linear-gradient(135deg, #5a1a1c, #2b1214 68%, #1c0c0d);
+    }
+
+    .video-stage::before {
+      content: "";
+      position: absolute;
+      inset: 22px;
+      border: 1px solid rgba(234,216,183,.16);
+      border-radius: 18px;
+      pointer-events: none;
+    }
+
+    .play {
+      width: 82px;
+      height: 82px;
+      margin: 0 auto 18px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 50%;
+      background: rgba(255,255,255,.08);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.45rem;
+    }
+
+    .video-stage h3 {
+      margin: 0;
+      font-size: clamp(1.5rem, 3vw, 2rem);
       font-weight: 500;
     }
 
-    .section-head p {
-      margin: 0;
-      color: var(--muted);
+    .video-stage p {
+      max-width: 430px;
+      margin: 8px auto 0;
+      color: rgba(255,249,240,.72);
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.93rem;
+      font-size: .84rem;
     }
 
-    .performances {
-      display: grid;
-      gap: 16px;
+    .video-link {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
     }
 
-    .performance-card {
-      display: grid;
-      grid-template-columns: 54px 1fr auto;
-      align-items: center;
-      gap: 18px;
-      padding: 21px 22px;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: rgba(255, 252, 246, 0.72);
+    .meta {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 34px;
     }
 
-    .music-icon {
-      display: grid;
-      place-items: center;
-      width: 54px;
-      height: 54px;
-      border-radius: 50%;
-      color: var(--maroon);
-      background: rgba(111, 29, 27, 0.075);
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 1.35rem;
-    }
-
-    .performance-card h3 {
-      margin: 0 0 3px;
-      color: var(--ink);
-      font-size: 1.08rem;
-      font-weight: 600;
-    }
-
-    .performance-card p {
-      margin: 0;
-      color: var(--muted);
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.88rem;
-    }
-
-    .status {
-      white-space: nowrap;
-      padding: 7px 11px;
-      border: 1px solid rgba(186, 132, 49, 0.32);
+    .badge {
+      width: max-content;
+      margin-bottom: 16px;
+      padding: 7px 10px;
+      border: 1px solid rgba(185,133,50,.32);
       border-radius: 999px;
-      color: #8b621f;
-      background: rgba(186, 132, 49, 0.08);
+      color: #8c6220;
+      background: rgba(185,133,50,.08);
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.75rem;
+      font-size: .7rem;
       font-weight: 700;
-      letter-spacing: 0.05em;
+      letter-spacing: .08em;
       text-transform: uppercase;
     }
 
-    .note {
-      margin-top: 18px;
-      padding: 18px 20px;
-      border-left: 3px solid var(--gold);
-      border-radius: 0 12px 12px 0;
+    .meta h3 {
+      margin: 0 0 12px;
+      color: var(--deep);
+      font-size: 1.45rem;
+      font-weight: 500;
+    }
+
+    .meta p {
+      margin: 0 0 24px;
       color: var(--muted);
-      background: rgba(186, 132, 49, 0.06);
-      font-size: 0.96rem;
+      font-size: .94rem;
+    }
+
+    .button {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 18px;
+      border-radius: 999px;
+      color: #fff8ef;
+      background: var(--maroon);
+      text-decoration: none;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .83rem;
+      font-weight: 700;
+      box-shadow: 0 10px 25px rgba(113,31,32,.18);
+    }
+
+    .offering {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .card {
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(255,251,242,.76);
+    }
+
+    .card h3 {
+      margin: 0 0 12px;
+      color: var(--deep);
+      font-size: 1.26rem;
+      font-weight: 500;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .97rem;
+    }
+
+    .dark {
+      background: linear-gradient(145deg, #711f20, #431315);
+    }
+
+    .dark h3 { color: #fff8ef; }
+    .dark p { color: rgba(255,248,239,.83); }
+
+    .signature {
+      margin-top: 16px;
+      color: var(--gold-soft);
+      font-style: italic;
     }
 
     footer {
-      padding: 54px 10px 8px;
+      padding: 50px 0 42px;
       text-align: center;
-      color: #927f76;
+      color: #9a877e;
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.78rem;
+      font-size: .76rem;
     }
 
-    footer span { color: var(--gold); }
+    @media (max-width: 820px) {
+      .performance,
+      .offering { grid-template-columns: 1fr; }
+      .video-stage { min-height: 320px; }
+    }
 
-    @media (max-width: 620px) {
-      .page { padding-top: 18px; }
-      .hero { padding: 52px 22px 42px; border-radius: 22px; }
-      .section { padding-top: 42px; }
-      .performance-card {
-        grid-template-columns: 46px 1fr;
-        gap: 14px;
-        padding: 17px;
-      }
-      .music-icon { width: 46px; height: 46px; }
-      .status { grid-column: 2; justify-self: start; }
+    @media (max-width: 560px) {
+      .shell { width: min(100% - 22px, 1040px); }
+      .topbar { position: static; }
+      .nav { min-height: 58px; }
+      .hero { padding-top: 16px; }
+      .hero-card { border-radius: 22px; }
+      .apology { padding: 20px; }
+      .section { padding-top: 38px; }
+      .video-stage { min-height: 280px; padding: 26px 20px; }
+      .meta, .card { padding: 24px 21px; }
+      .button { width: 100%; }
     }
   </style>
 </head>
 <body>
-  <main class="page">
+  <header class="topbar">
+    <div class="shell nav">
+      <a class="brand" href="#top">Giridhara Datta</a>
+      <a href="#recording">Current recording ↓</a>
+    </div>
+  </header>
+
+  <main id="top">
     <section class="hero">
-      <p class="eyebrow">Carnatic Vocal</p>
-      <h1>Giridhara Datta</h1>
-      <p class="role">Music Performance Portfolio</p>
-      <div class="ornament" aria-hidden="true">◆</div>
-      <p class="intro">
-        A small collection of my Carnatic vocal performances, shared with reverence for the tradition and with a sincere desire to keep learning, refining, and growing as a musician.
-      </p>
+      <div class="shell">
+        <div class="hero-card">
+          <div class="eyebrow">With Pranams</div>
+          <h1>To Ranjani & Gayatri</h1>
+          <p class="dedication">A very small offering, from someone who has admired and revered your music for years.</p>
+          <div class="ornament" aria-hidden="true">◆</div>
+
+          <div class="apology">
+            <strong>My sincere apologies if you are seeing this page before I have replaced the recording below.</strong>
+            <p>
+              I did not have any of my singing uploaded publicly anywhere when I came across this opportunity. I am presently trying to record and upload a proper piece specifically for this application. Since the number of slots is limited, and I was genuinely afraid of missing the chance to learn under you, I submitted this website link immediately and placed an informal video of mine here temporarily, simply so that there is something available to hear in the meantime.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="section" id="performances">
-      <div class="section-head">
-        <h2>Performances</h2>
-        <p>Recordings will appear here as they are added.</p>
-      </div>
+    <section class="section" id="recording">
+      <div class="shell">
+        <div class="section-head">
+          <div class="kicker">Temporary recording</div>
+          <h2>An informal clip of me singing</h2>
+          <p class="section-note">
+            This is not the recording I intend as my final submission. I am recording a proper performance now and will replace only this video link as soon as it is ready; this website URL will remain the same.
+          </p>
+        </div>
 
-      <div class="performances">
-        <article class="performance-card">
-          <div class="music-icon" aria-hidden="true">♪</div>
-          <div>
-            <h3>Featured Carnatic Vocal Recording</h3>
-            <p>A fresh performance is currently being prepared for this portfolio.</p>
+        <article class="performance">
+          <div class="video-stage">
+            <div>
+              <div class="play" aria-hidden="true">▶</div>
+              <h3>Play the current recording</h3>
+              <p>Opens the informal video currently being used as a placeholder.</p>
+            </div>
+            <a class="video-link js-performance-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Open current singing video"></a>
           </div>
-          <span class="status">Uploading shortly</span>
+
+          <div class="meta">
+            <div class="badge">Placeholder only</div>
+            <h3>Current informal recording</h3>
+            <p>
+              I am sharing this only because I had no public upload ready at the time of applying. A fresh, dedicated recording is being prepared for this page.
+            </p>
+            <a class="button js-performance-link" href="#" target="_blank" rel="noopener noreferrer">Watch current video ↗</a>
+          </div>
         </article>
       </div>
-
-      <div class="note">
-        This page is being updated with my latest recordings. Please revisit this same link for the newest performance.
-      </div>
     </section>
 
-    <footer>
-      Giridhara Datta <span>•</span> Carnatic Vocal
-    </footer>
+    <section class="section">
+      <div class="shell">
+        <div class="section-head">
+          <div class="kicker">Why this means so much to me</div>
+          <h2>A chance I did not want to let pass</h2>
+        </div>
+
+        <div class="offering">
+          <div class="card">
+            <h3>My intention</h3>
+            <p>
+              I am not approaching this merely as another class or another item to add to a profile. I deeply admire the musicianship, discipline, bhava, and integrity that I hear in your music. The possibility of learning under you means far more to me than I can express properly on a webpage.
+            </p>
+          </div>
+
+          <div class="card dark">
+            <h3>With humility</h3>
+            <p>
+              I know that a hastily arranged page and an informal clip are not the way I would ideally present myself before artists I hold in such reverence. I only chose to do this because I did not want a lack of an existing upload to make me miss the opportunity altogether. I hope you will kindly excuse the temporary nature of the recording.
+            </p>
+            <div class="signature">— Giridhara Datta</div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="shell">
+    Giridhara Datta · Carnatic Vocal · With pranams to Ranjani & Gayatri
+  </footer>
+
+  <script>
+    // Replace only this URL when the final recording is ready.
+    const CURRENT_PERFORMANCE_URL = "https://drive.google.com/file/d/1tdaS4gJQKTqnqjV_x9bXiqHUSNyGgfy_/view?usp=drivesdk";
+
+    document.querySelectorAll('.js-performance-link').forEach(link => {
+      link.href = CURRENT_PERFORMANCE_URL;
+    });
+  </script>
 </body>
 </html>
