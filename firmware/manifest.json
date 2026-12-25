@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "chip": "ESP32",
+  "RX": "/firmware/Receiver-v2.bin",
+  "TX": "/firmware/Transmitter-v2.bin"
+}
